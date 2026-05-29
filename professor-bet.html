@@ -1,0 +1,103 @@
+<!Doctype>
+<html lang="PT-BR">
+	<head> 
+		<meta charset="utf-8">
+		<title>projetor.bet</title>
+		<style>
+			#titulo {
+			display: inline-block;
+			border-radius: 5px;
+			border: 1px solid;
+			margin: 0;
+			padding: 0;
+			width: 100%;
+			font-size: 54;
+			font-weight: 700;
+			text-align: center;
+			background-color: red;
+			color: black;
+			}
+			body { 
+			background-color: lightgray;
+			}
+			#subtitulo {
+			color: white;
+			font-size: 24;
+			text-align: center;
+			display: inline-block;
+			border-radius: 5px;
+			border: 1px solid;
+			padding: 0;
+			margin: 0;
+			width: 100%;
+			background-color: black
+			}
+			#btn {
+			display: inline-block;
+			background-color: black;
+			border-radius: 5px;
+			border: 1px solid;
+			margin: 0;
+			padding: 0;
+			width: 100%;
+			}
+			#tela2 {
+			color: black;
+			display: inline-block;
+			margin: 0;
+			padding: 0;
+			width: 100%;
+			background-color: white;
+			border-radius: 5px;
+			border: 1px solid;
+			text-align: center;
+			font-weight: 700;
+			font-size: 24;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="titulo">
+			<h1>projetor.bet<h1>
+		</div>
+                <div id="subtitulo">
+                	<P>seu site oficial de apostas</p>
+                </div>	
+		<div id="btn">
+		<button id="botao">aperte e aposte</button>
+		</div>
+		<div id="tela">
+			<p id="tela2"></p>
+		</div>
+		<script>
+			const tela0 = document.getElementById("tela2");
+			const btn = document.getElementById("botao");
+			
+			function ganhar() {
+			tela0.textContent = "ganhou";
+			console.log("ganhou");
+			}
+			function perder() {
+			tela0.textContent = "perdeu";
+			console.log("perdeu");
+			}
+			function aposta () {
+			let a = Math.floor(Math.random() * 2);
+			let b = Math.floor(Math.random() * 2);
+			let c = Math.floor(Math.random() * 2);
+			
+			let foobar = a + b + c;
+			
+			if (foobar === 3) {
+				ganhar();
+			} else {
+				perder();
+			}
+			}
+			
+			btn.addEventListener("click", function () {
+				aposta();
+			});
+		</script>
+	</body>
+</html>	
