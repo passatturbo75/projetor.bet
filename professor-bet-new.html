@@ -1,0 +1,194 @@
+<!Doctype>
+<html lang="PT-BR">
+	<head> 
+		<meta charset="utf-8">
+		<title>projetor.bet</title>
+		<style>
+			#titulo {
+			display: inline-block;
+			border-radius: 5px;
+			border: 1px solid;
+			margin: 0;
+			padding: 0;
+			width: 100%;
+			font-size: 54px;
+			font-weight: 700;
+			text-align: center;
+			background-color: red;
+			color: black;
+			}
+			body { 
+			background-color: lightgray;
+			}
+			#subtitulo {
+			color: white;
+			font-size: 24px;
+			text-align: center;
+			display: inline-block;
+			border-radius: 5px;
+			border: 1px solid;
+			padding: 0;
+			margin: 0;
+			width: 100%;
+			background-color: black
+			}
+			#btn {
+			display: inline-block;
+			background-color: black;
+			border-radius: 5px;
+			border: 1px solid;
+			margin: 0;
+			padding: 0;
+			width: 100%;
+			}
+			#tela2 {
+			color: black;
+			display: inline-block;
+			margin: 0;
+			padding: 0;
+			width: 100%;
+			background-color: white;
+			border-radius: 5px;
+			border: 1px solid;
+			text-align: center;
+			font-weight: 700;
+			font-size: 24px;
+			}
+			#cçnq {
+			border-radius: 5px;
+			border: 1px solid;
+			padding: 0;
+			margin: 0;
+			width: 100%;
+			background-color: darkgray;
+			height: 100%;
+			}
+			#botao {
+			border: none;
+			border-radius: 5px;
+			box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+			cursor: pointer;
+			transition: all 0.3s ease;
+			font-size: 14px;
+			font-weight: bold;
+			}
+			#botao:hover {
+			background-color: #0056b3;
+			box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+			transform: translateY(-2px);
+			}
+			#botao:active {
+			transform: translateY(0);
+			box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+			}
+		</style>
+	</head>
+	<body>
+		<div id="titulo">
+			<marquee><h1>projetor.bet</h1></marquee>
+		</div>
+                <div id="subtitulo">
+                	<P>seu site oficial de apostas</p>
+			<button id="botao">aperte e aposte</button>
+		</div>
+		<div id="tela">
+			<p id="tela2"></p>
+		</div>
+		<div id="cçnq">
+		<canvas id="cçnq2"></canvas>
+		</div>
+		<script>
+			const tela0 = document.getElementById("tela2");
+			const btn = document.getElementById("botao");
+			const cçnq1 = document.getElementById("cçnq2");
+			const ctx = cçnq1.getContext("2d");
+			
+			function ganhar() {
+			tela0.textContent = "ganhou";
+			console.log("ganhou");
+			}
+			function perder() {
+			tela0.textContent = "perdeu";
+			console.log("perdeu");
+			}
+			
+			//caça niquel
+			
+			function one() {
+			console.log("um");
+			}
+			function two() {
+			console.log("dois");
+			}
+			function three() {
+			console.log("tres");
+			}
+			function four() {
+			console.log("quatro");
+			}
+			function five() {
+			console.log("cinco");
+			}
+			function six() {
+			console.log("seis");
+			}
+			function seven() {
+			console.log("sete");
+			}
+			function eight() {
+			console.log("oito");
+			}
+			
+			function aposta () {
+			let a = Math.floor(Math.random() * 2);
+			let b = Math.floor(Math.random() * 2);
+			let c = Math.floor(Math.random() * 2);
+			
+			let foobar = a + b + c;
+			
+			if (foobar === 3) {
+				ganhar();
+			} else {
+				perder();
+			}
+			
+			//000
+			if (a === 0 && b === 0 && c === 0) { 
+				one();
+			}
+			//001
+			if (a === 0 && b === 0 && c === 1) {
+				two();
+			}
+			//010
+			if (a === 0 && b === 1 && c === 0) { 
+				three();
+			}
+			//011
+			if (a === 0 && b === 1 && c === 1) { 
+				four();
+			}
+			//100
+			if (a === 1 && b === 0 && c === 0) { 
+				five();
+			}
+			//101
+			if (a === 1 && b === 0 && c === 1) { 
+				six();
+			}
+			//110
+			if (a === 1 && b === 1 && c === 0) {
+				seven();
+			}
+			//111
+			if (a === 1 && b === 1 && c === 1) {
+				eight();
+			}
+			}
+			
+			btn.addEventListener("click", function () {
+				aposta();
+			});
+		</script>
+	</body>
+</html>	
